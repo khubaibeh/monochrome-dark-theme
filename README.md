@@ -23,6 +23,31 @@ Red (`#d9685e`) appears only for errors. The theme sets no bold or italic styles
 
 Declared names in TypeScript, JavaScript and Go only turn blue with language server help. See [Semantic tokens](docs/semantic-tokens.md).
 
+### With a coding agent
+
+To have a coding agent do the setup, paste the prompt below into one running on the machine where Zed is installed. Step 3 turns on semantic tokens for every project; leave it out to install the theme alone.
+
+```text
+Set up the Monochrome Dark theme for Zed from https://github.com/khubaibeh/monochrome-dark-theme.
+
+1. Download https://raw.githubusercontent.com/khubaibeh/monochrome-dark-theme/main/themes/monochrome-dark.json
+   into Zed's themes folder: %APPDATA%\Zed\themes on Windows, ~/.config/zed/themes on macOS and Linux.
+   Create the folder if it does not exist.
+
+2. Open Zed's user settings: %APPDATA%\Zed\settings.json on Windows, ~/.config/zed/settings.json on
+   macOS and Linux. The file allows comments and trailing commas; keep them. If "theme" is missing
+   or a string, set it to "Monochrome Dark". If it is an object, set its "dark" key to
+   "Monochrome Dark". Change nothing else in this step.
+
+3. Read https://raw.githubusercontent.com/khubaibeh/monochrome-dark-theme/main/docs/semantic-tokens.md.
+   Set "semantic_tokens": "combined" in the same settings file, and add the rules it lists to
+   "global_lsp_settings"."semantic_token_rules". Keep any rules already there and do not add a rule
+   that is already present.
+
+Zed reloads the theme and settings on its own. Language servers that are already running pick up
+step 3 after the "editor: restart language server" action. Tell me what you changed.
+```
+
 ## Development
 
 The theme is generated from the modules in `src/`. Building needs Node.js 20 or later and has no dependencies.
