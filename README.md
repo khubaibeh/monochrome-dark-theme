@@ -2,6 +2,27 @@
 
 A dark theme for [Zed](https://zed.dev) that is almost entirely gray.
 
+Code is separated by brightness rather than by color. Declared names are the brightest, then control flow, then ordinary names, then literals, keywords, comments and punctuation. Three tints mark where to look:
+
+| Tint | Hex | Used for |
+|---|---|---|
+| Blue | `#a4d0ff` | Declared functions, methods, classes and types; Markdown headings |
+| Yellow | `#ddc97c` | Control flow: `return`, `if`, `else`, `break` |
+| Slate | `#7f8e9e` | Keywords: `function`, `class`, `const`, `fn`, `let`, `def` |
+
+Red (`#d9685e`) appears only for errors. The theme sets no bold or italic styles.
+
+## Install
+
+1. Copy [`themes/cairn.json`](themes/cairn.json) into Zed's themes folder: `%APPDATA%\Zed\themes` on Windows, `~/.config/zed/themes` on macOS and Linux. With Node.js installed, `npm run install-theme` does this for you.
+2. Open the theme selector (`ctrl-k ctrl-t`, or `cmd-k cmd-t` on macOS) and choose **Cairn**, or set it in your settings:
+
+   ```json
+   "theme": "Cairn"
+   ```
+
+Declared names in TypeScript, JavaScript and Go only turn blue with language server help. See [Semantic tokens](docs/semantic-tokens.md).
+
 ## Development
 
 The theme is generated from the modules in `src/`. Building needs Node.js 20 or later and has no dependencies.
