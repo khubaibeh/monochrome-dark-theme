@@ -4,7 +4,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { themeFamily } from "../src/theme.mjs";
 
-const THEME_FILE_NAME = "cairn.json";
+const THEME_FILE_NAME = "monochrome-dark.json";
 
 const outputFile = fileURLToPath(new URL(`../themes/${THEME_FILE_NAME}`, import.meta.url));
 

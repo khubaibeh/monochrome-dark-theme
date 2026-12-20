@@ -1,4 +1,4 @@
-# Cairn
+# Monochrome Dark
 
 A dark theme for [Zed](https://zed.dev) that is almost entirely gray.
 
@@ -14,11 +14,11 @@ Red (`#d9685e`) appears only for errors. The theme sets no bold or italic styles
 
 ## Install
 
-1. Copy [`themes/cairn.json`](themes/cairn.json) into Zed's themes folder: `%APPDATA%\Zed\themes` on Windows, `~/.config/zed/themes` on macOS and Linux. With Node.js installed, `npm run install-theme` does this for you.
-2. Open the theme selector (`ctrl-k ctrl-t`, or `cmd-k cmd-t` on macOS) and choose **Cairn**, or set it in your settings:
+1. Copy [`themes/monochrome-dark.json`](themes/monochrome-dark.json) into Zed's themes folder: `%APPDATA%\Zed\themes` on Windows, `~/.config/zed/themes` on macOS and Linux. With Node.js installed, `npm run install-theme` does this for you.
+2. Open the theme selector (`ctrl-k ctrl-t`, or `cmd-k cmd-t` on macOS) and choose **Monochrome Dark**, or set it in your settings:
 
    ```json
-   "theme": "Cairn"
+   "theme": "Monochrome Dark"
    ```
 
 Declared names in TypeScript, JavaScript and Go only turn blue with language server help. See [Semantic tokens](docs/semantic-tokens.md).
@@ -28,7 +28,7 @@ Declared names in TypeScript, JavaScript and Go only turn blue with language ser
 The theme is generated from the modules in `src/`. Building needs Node.js 20 or later and has no dependencies.
 
 ```sh
-npm run build          # write themes/cairn.json
+npm run build          # write themes/monochrome-dark.json
 npm run install-theme  # build, then copy the file into Zed's themes folder
 npm run dev            # build and install again whenever a file in src/ changes
 ```
@@ -46,7 +46,7 @@ The themes folder is `%APPDATA%\Zed\themes` on Windows and `~/.config/zed/themes
 | `src/syntax.mjs` | Highlight captures grouped into roles, one color per role |
 | `src/ui.mjs` | Interface, terminal and status colors |
 | `src/theme.mjs` | The theme family Zed reads |
-| `scripts/build.mjs` | Writes `themes/cairn.json` and installs it with `--install` |
+| `scripts/build.mjs` | Writes `themes/monochrome-dark.json` and installs it with `--install` |
 | `scripts/watch.mjs` | Rebuilds and installs on every change in `src/` |
 
 ## Documentation

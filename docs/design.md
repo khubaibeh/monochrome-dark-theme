@@ -1,6 +1,6 @@
 # Design
 
-Cairn separates code by brightness. Most of the palette is gray, three tints mark where to look, and red is kept for errors.
+Monochrome Dark separates code by brightness. Most of the palette is gray, three tints mark where to look, and red is kept for errors.
 
 ## Palette
 
@@ -71,7 +71,7 @@ Strings and numbers are a step below names so that a line's identifiers stand ou
 
 ### How captures are matched
 
-Zed resolves a capture by its longest matching prefix: `function.method.call` tries `function.method.call`, then `function.method`, then `function`. Cairn lists every capture it styles, including the longer ones, so each role controls exactly the captures named in it and nothing inherits a color through a shorter prefix. A capture can belong to only one role. The build fails if two roles claim the same capture.
+Zed resolves a capture by its longest matching prefix: `function.method.call` tries `function.method.call`, then `function.method`, then `function`. Monochrome Dark lists every capture it styles, including the longer ones, so each role controls exactly the captures named in it and nothing inherits a color through a shorter prefix. A capture can belong to only one role. The build fails if two roles claim the same capture.
 
 The capture names come from the highlight queries Zed ships for each language.
 
@@ -79,7 +79,7 @@ The capture names come from the highlight queries Zed ships for each language.
 
 A theme colors captures, not individual words, so two words with the same capture always share a color. Zed's built-in queries set some limits:
 
-- **Keywords.** Rust, Go and Python put declaration keywords (`fn`, `struct`, `func`, `def`) in the plain `keyword` capture along with `let`, `pub`, `use`, `var` and, in Python, nearly every keyword. Coloring `fn` slate also colors `let` slate. Cairn accepts this and gives all of them the slate tint, which keeps them a step apart from operators and punctuation.
+- **Keywords.** Rust, Go and Python put declaration keywords (`fn`, `struct`, `func`, `def`) in the plain `keyword` capture along with `let`, `pub`, `use`, `var` and, in Python, nearly every keyword. Coloring `fn` slate also colors `let` slate. Monochrome Dark accepts this and gives all of them the slate tint, which keeps them a step apart from operators and punctuation.
 - **Loops and exceptions.** TypeScript, JavaScript, Rust and Go give `for`, `while`, `loop`, `try`, `catch`, `finally` and `await` the same `keyword.control` capture as `return` and `if`, so they are yellow too.
 - **Python control flow.** Python's grammar has no `keyword.control` capture, so `if` and `return` are slate like other keywords.
 
