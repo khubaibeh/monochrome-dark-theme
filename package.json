@@ -1,6 +1,7 @@
 {
   "name": "cairn-zed-theme",
   "description": "A dark, almost entirely gray theme for Zed",
+  "license": "MIT",
   "private": true,
   "type": "module",
   "engines": {
