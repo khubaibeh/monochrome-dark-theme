@@ -84,3 +84,14 @@ A theme colors captures, not individual words, so two words with the same captur
 - **Python control flow.** Python's grammar has no `keyword.control` capture, so `if` and `return` are slate like other keywords.
 
 Extensions cannot replace the queries of a language built into Zed, so these limits cannot be fixed from a theme or an extension.
+
+## Interface
+
+[`src/ui.mjs`](../src/ui.mjs) styles everything outside the code: panels, tabs, the status bar, the terminal and diagnostics.
+
+- **Surfaces** are grays a few steps above the editor background. Panels and tab bars sit 5 levels up, elevated surfaces 10, and hovered or selected elements between 14 and 28. The active tab and the toolbar share the editor background so the open file reads as one piece.
+- **Overlays** such as selections, search matches and the active line are translucent white, so they stack on any surface without changing its tone.
+- **Errors** are the only status with a hue: red text, a faint red background and a red border. Warnings, hints, info and success are grays of different brightness.
+- **Version control** stays gray. Added lines are brighter than deleted ones and conflicts are the brightest.
+- **The terminal** maps its eight ANSI colors onto grays, except red, so command output keeps a structure without adding hues. Dim variants are the normal color at about 70% opacity.
+- **Collaborators** each get a gray cursor of a different brightness. Zed fills any player slot a theme leaves out with a color, so all eight are set.
