@@ -32,3 +32,4 @@ The themes folder is `%APPDATA%\Zed\themes` on Windows and `~/.config/zed/themes
 
 - [Design](docs/design.md): the palette, which role each token gets, and what a theme cannot separate
 - [Semantic tokens](docs/semantic-tokens.md): settings that let language servers mark declared names
+- [Svelte](docs/svelte.md): a patched highlight query that separates branching blocks and snippet names
