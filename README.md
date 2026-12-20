@@ -48,6 +48,17 @@ The themes folder is `%APPDATA%\Zed\themes` on Windows and `~/.config/zed/themes
 | `src/theme.mjs` | The theme family Zed reads |
 | `scripts/build.mjs` | Writes `themes/monochrome-dark.json` and installs it with `--install` |
 | `scripts/watch.mjs` | Rebuilds and installs on every change in `src/` |
+| `extension.toml` | The manifest Zed reads when the repository is installed as an extension |
+
+### Releasing
+
+The Zed extension registry builds the extension from this repository's `themes/` folder, so commit the rebuilt `themes/monochrome-dark.json` with every change to `src/`.
+
+1. Raise `version` in `extension.toml` and commit.
+2. In a fork of [zed-industries/extensions](https://github.com/zed-industries/extensions), move the `extensions/monochrome-dark-theme` submodule to that commit and set the same `version` in `extensions.toml`.
+3. Open a pull request there. The new version is published once it is merged.
+
+Before releasing, the extension can be tried locally with the `zed: install dev extension` action, pointing it at this folder. Remove any copy in Zed's themes folder first, or the theme appears twice in the selector.
 
 ## Documentation
 

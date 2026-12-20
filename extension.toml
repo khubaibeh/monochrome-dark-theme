@@ -1,0 +1,7 @@
+id = "monochrome-dark-theme"
+name = "Monochrome Dark"
+version = "0.1.0"
+schema_version = 1
+authors = ["Khubaib Ehsan"]
+description = "A nearly monochrome dark theme: grayscale code with blue declarations and yellow control flow"
+repository = "https://github.com/khubaibeh/monochrome-dark-theme"
